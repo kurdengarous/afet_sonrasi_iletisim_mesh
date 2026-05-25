@@ -1,0 +1,64 @@
+name: afetnet
+description: AfetNet — Bluetooth Mesh ile afet sonrası iletişim. Offline, multi-hop, uçtan uca şifreli.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State + Routing
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.7
+
+  # BLE + Nearby
+  flutter_blue_plus: ^1.32.12
+  nearby_connections: ^4.2.0
+
+  # Crypto + Storage
+  cryptography: ^2.7.0
+  crypto: ^3.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_secure_storage: ^9.2.2
+
+  # Permissions / Connectivity / Background
+  permission_handler: ^11.3.1
+  connectivity_plus: ^6.0.5
+  flutter_background_service: ^5.0.10
+
+  # Map / Topology / Location
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  graphview: ^1.2.0
+  geolocator: ^13.0.1
+  path_provider: ^2.1.4
+
+  # Utils
+  uuid: ^4.5.1
+  equatable: ^2.0.5
+  collection: ^1.18.0
+  intl: ^0.20.2
+  archive: ^3.6.1
+  logger: ^2.4.0
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+  very_good_analysis: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/i18n/

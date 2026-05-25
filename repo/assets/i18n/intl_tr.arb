@@ -1,0 +1,9 @@
+{
+  "@@locale": "tr",
+  "appTitle": "AfetNet",
+  "meshStatus": "Mesh Durumu",
+  "conversations": "Sohbetler",
+  "sos": "SOS",
+  "topology": "Topoloji",
+  "noNeighbors": "Henüz komşu yok"
+}

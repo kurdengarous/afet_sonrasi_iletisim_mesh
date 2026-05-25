@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "appTitle": "AfetNet",
+  "meshStatus": "Mesh Status",
+  "conversations": "Chats",
+  "sos": "SOS",
+  "topology": "Topology",
+  "noNeighbors": "No neighbors yet"
+}
